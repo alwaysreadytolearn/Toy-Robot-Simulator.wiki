@@ -1,0 +1,2 @@
+Welcome to the Toy-Robot-Simulator wiki!
+<a href="https://codeclimate.com/github/alwaysreadytolearn/Toy-Robot-Simulator/test_coverage"><img src="https://api.codeclimate.com/v1/badges/275b46e5ff80ba884751/test_coverage" /></a>
